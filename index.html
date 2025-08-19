@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>TaskFlow - Organize Your Life</title>
+    
+</head>
+<body>
+    <!-- Hero -->
+    <section class="hero visible">
+        <div class="hero-content">
+            <h1>TaskFlow</h1>
+            <p>Organize your life, boost your productivity.</p>
+            <button>Get Started <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></button>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Features</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Everything you need to stay organized and productive</p>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Easy Task Management</h3>
+                    <p>Create, edit, and organize tasks effortlessly with our intuitive interface.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-bell"></i>
+                    <h3>Smart Reminders</h3>
+                    <p>Never miss a deadline with our intelligent notification system.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Progress Tracking</h3>
+                    <p>Monitor your productivity with beautiful visual reports and analytics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Users Say</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Join thousands of satisfied users who transformed their productivity</p>
+            </div>
+            <div class="reviews">
+                <div class="review">
+                    "TaskFlow completely changed how I manage my day! The interface is beautiful and the features are incredibly useful."
+                    <span>- Sarah L., Project Manager</span>
+                </div>
+                <div class="review">
+                    "The reminders are a lifesaver. I've never been more on top of my tasks. Highly recommend to anyone looking to boost productivity."
+                    <span>- Ahmed M., Software Developer</span>
+                </div>
+                <div class="review">
+                    "Simple, intuitive, and powerful. Just what I needed to organize my busy schedule and keep track of everything."
+                    <span>- John D., Entrepreneur</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pricing</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Choose the plan that works best for you</p>
+            </div>
+            <div class="pricing">
+                <div class="plan">
+                    <h3>Free</h3>
+                    <p class="price">$0</p>
+                    <p>Perfect for getting started</p>
+                    <ul>
+                        <li>Up to 50 tasks</li>
+                        <li>Basic reminders</li>
+                        <li>1 week history</li>
+                        <li>Community support</li>
+                    </ul>
+                    <button>Get Started</button>
+                </div>
+                <div class="plan popular">
+                    <h3>Pro</h3>
+                    <p class="price">$9/mo</p>
+                    <p>For power users</p>
+                    <ul>
+                        <li>Unlimited tasks</li>
+                        <li>Smart reminders</li>
+                        <li>1 year history</li>
+                        <li>Priority support</li>
+                        <li>Advanced analytics</li>
+                    </ul>
+                    <button>Try Free for 14 Days</button>
+                </div>
+                <div class="plan">
+                    <h3>Team</h3>
+                    <p class="price">$29/mo</p>
+                    <p>Collaborate with your team</p>
+                    <ul>
+                        <li>Everything in Pro</li>
+                        <li>Up to 10 team members</li>
+                        <li>Shared projects</li>
+                        <li>Admin controls</li>
+                        <li>Team analytics</li>
+                    </ul>
+                    <button>Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Contact us: <a href="mailto:info@taskflow.com">info@taskflow.com</a></p>
+            <div class="social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p class="copyright">&copy; 2025 TaskFlow. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Animation-->
+    <script>
+        const sections = document.querySelectorAll("section");
+        const revealOnScroll = () => {
+            const triggerBottom = window.innerHeight * 0.85;
+            sections.forEach(sec => {
+                const boxTop = sec.getBoundingClientRect().top;
+                if (boxTop < triggerBottom) {
+                    sec.classList.add("visible");
+                }
+            });
+        };
+        window.addEventListener("scroll", revealOnScroll);
+        revealOnScroll();
+    </script>
+</body>
+</html>
